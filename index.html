@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N1 Validator - 最小限のリスクで、事業の確信をつかむ。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                    },
+                    colors: {
+                        background: '#09090b', // zinc-950
+                        surface: '#18181b', // zinc-900
+                        primary: '#3b82f6', // blue-500
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #09090b;
+            color: #fafafa;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #2dd4bf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(24, 24, 27, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+    <header class="fixed w-full z-50 top-0 border-b border-white/5 bg-background/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-teal-400 rounded-md flex items-center justify-center text-black font-bold text-xs">N1</div>
+                <span class="font-bold text-lg tracking-tight">N1 Validator</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#problem" class="hover:text-white transition-colors">課題</a>
+                <a href="#features" class="hover:text-white transition-colors">特長</a>
+                <a href="#flow" class="hover:text-white transition-colors">利用の流れ</a>
+            </nav>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd67EHBK0fG9G09nS8NLRdcsfnnzmyF9t7SKxFsyJp1zqwQeQ/viewform?usp=publish-editor" target="_blank" class="bg-white text-black px-4 py-2 rounded-md text-sm font-bold hover:bg-zinc-200 transition-colors">
+                ウェイティングリストに登録
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-12">
+        <section class="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-medium uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+                    Beta Access Open
+                </div>
+                <h1 class="text-4xl lg:text-5xl font-bold tracking-tight leading-[1.3]">
+                    たった1人の「深い悩み」から<br>
+                    <span class="text-gradient">確実な事業ニーズを発見する</span>
+                </h1>
+                <p class="text-lg text-zinc-400 leading-relaxed max-w-lg">
+                    N1 Validatorは、実在するユーザーの課題分析からLP検証までをワンストップで自動化。
+                    思い込みによる開発を防ぎ、市場に求められるプロダクト作りを支援します。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd67EHBK0fG9G09nS8NLRdcsfnnzmyF9t7SKxFsyJp1zqwQeQ/viewform?usp=publish-editor" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-3.5 rounded-lg font-bold transition-all shadow-[0_0_20px_-5px_rgba(59,130,246,0.4)] text-center">
+                        早期アクセスを申請する
+                    </a>
+                </div>
+            </div>
+
+            <div class="glass-card p-1 rounded-2xl shadow-2xl relative overflow-hidden group border-zinc-700">
+                <div class="absolute -top-20 -right-20 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl group-hover:bg-blue-500/30 transition-all duration-700"></div>
+                <div class="bg-zinc-900 rounded-xl p-6 h-full flex flex-col justify-between">
+                    <div class="flex justify-between items-center mb-6 border-b border-zinc-800 pb-4">
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <div class="text-xs text-zinc-500 font-mono">Analysis Mode</div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded bg-zinc-800/50 border border-zinc-700/50">
+                            <div class="w-10 h-10 rounded-full bg-zinc-700 flex-shrink-0"></div>
+                            <div class="flex-1 space-y-2">
+                                <div class="h-2 w-24 bg-zinc-600 rounded"></div>
+                                <div class="h-2 w-full bg-zinc-700 rounded"></div>
+                                <div class="h-2 w-2/3 bg-zinc-700 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center text-blue-400">
+                            <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                        </div>
+                        <div class="p-4 rounded border border-blue-500/30 bg-blue-500/10">
+                            <div class="text-xs text-blue-300 font-bold mb-1">DETECTED INSIGHT</div>
+                            <div class="text-sm text-blue-100">「既存ツールへのコスト不満」と「移行の面倒さ」が強い課題として検出されました。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem" class="max-w-7xl mx-auto px-6 py-24 border-t border-white/5">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">こんな課題はありませんか？</h2>
+                <p class="text-zinc-400 text-lg">新規事業やプロダクト開発において、<br class="md:hidden">多くのチームが直面する問題です。</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors">
+                    <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-6 text-zinc-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">ペルソナが不明確</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        「誰の」課題を解決するかが曖昧なまま開発を進めてしまい、リリース後にターゲットがいないことに気づく。
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors">
+                    <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-6 text-zinc-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">検証に時間がかかる</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        LP作成や広告運用の準備に工数を取られ、本来集中すべき「アイデアの価値検証」までに時間がかかりすぎる。
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors">
+                    <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-6 text-zinc-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">マーケティングコストの増大</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        広範囲への広告配信は獲得単価（CPA）が高騰しがち。本当に届けたいユーザー層へ効率的にアプローチできていない。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-24 bg-zinc-900/30">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <span class="text-blue-400 font-semibold tracking-wider text-xs uppercase">Features</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">N1 Validatorが選ばれる理由</h2>
+                    <p class="text-zinc-400 mt-4">確実なニーズ検証に必要な機能を、ワンストップで提供します。</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-black p-8 rounded-2xl border border-zinc-800">
+                        <h3 class="text-xl font-bold mb-3 text-white">SNS深層分析</h3>
+                        <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                            ターゲットとなるSNSユーザーの投稿データを分析し、顕在化していない「切実な悩み」や「行動パターン」を抽出します。
+                        </p>
+                        <div class="w-full bg-zinc-900 h-1 rounded mb-4 overflow-hidden">
+                            <div class="bg-blue-500 h-full w-3/4"></div>
+                        </div>
+                        <p class="text-xs text-zinc-500">課題発見の精度向上</p>
+                    </div>
+
+                    <div class="bg-black p-8 rounded-2xl border border-zinc-800">
+                        <h3 class="text-xl font-bold mb-3 text-white">検証用LPの自動生成</h3>
+                        <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                            ユーザーの言葉（ボイス・オブ・カスタマー）を活用した、刺さるコピーライティングのLPをAIが即座に構築します。
+                        </p>
+                        <ul class="text-xs text-zinc-400 space-y-2">
+                            <li class="flex items-center gap-2"><span class="text-teal-500">✓</span> デザイン不要</li>
+                            <li class="flex items-center gap-2"><span class="text-teal-500">✓</span> サーバー構築不要</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-black p-8 rounded-2xl border border-zinc-800">
+                        <h3 class="text-xl font-bold mb-3 text-white">ピンポイント・ターゲティング</h3>
+                        <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                            分析したユーザーと類似する属性（フォロワー等）へ向けて、少額から効率的に検証広告を配信できます。
+                        </p>
+                        <div class="flex items-center justify-between text-xs text-zinc-500 border-t border-zinc-800 pt-4">
+                            <span>Target Accuracy</span>
+                            <span class="text-blue-400 font-bold">High</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="flow" class="max-w-7xl mx-auto px-6 py-24">
+            <h2 class="text-3xl font-bold text-center mb-16">ご利用の流れ</h2>
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <div class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-zinc-800 -z-10"></div>
+
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-zinc-900 border border-zinc-700 rounded-full flex items-center justify-center text-xl font-bold mb-6 text-white group-hover:border-blue-500 transition-colors">1</div>
+                    <h3 class="font-bold text-lg mb-2">ターゲット選定</h3>
+                    <p class="text-sm text-zinc-400">SNS上で気になるユーザーを指定し、分析を開始します。</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-zinc-900 border border-zinc-700 rounded-full flex items-center justify-center text-xl font-bold mb-6 text-white group-hover:border-blue-500 transition-colors">2</div>
+                    <h3 class="font-bold text-lg mb-2">課題抽出・LP生成</h3>
+                    <p class="text-sm text-zinc-400">AIが課題を特定し、解決策となるLP案を自動作成します。</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-zinc-900 border border-zinc-700 rounded-full flex items-center justify-center text-xl font-bold mb-6 text-white group-hover:border-blue-500 transition-colors">3</div>
+                    <h3 class="font-bold text-lg mb-2">検証・拡散</h3>
+                    <p class="text-sm text-zinc-400">類似ユーザーへアプローチし、反応をデータ化します。</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-blue-600 border border-blue-400 rounded-full flex items-center justify-center text-xl font-bold mb-6 text-white shadow-lg shadow-blue-500/30">4</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">結果分析</h3>
+                    <p class="text-sm text-zinc-400">登録率などのデータから、事業化の判断を行います。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto px-6 py-24 border-t border-white/5 text-center">
+            <h2 class="text-3xl font-bold mb-6">まずは、ウェイティングリストへ</h2>
+            <p class="text-zinc-400 mb-10">
+                N1 Validatorは現在、招待制でベータ版を提供しています。<br>
+                ご興味をお持ちの方は、下記よりご登録ください。順次ご案内をお送りします。
+            </p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd67EHBK0fG9G09nS8NLRdcsfnnzmyF9t7SKxFsyJp1zqwQeQ/viewform?usp=publish-editor" target="_blank" class="inline-block bg-white text-black text-lg font-bold px-10 py-4 rounded-lg hover:bg-zinc-200 transition-colors">
+                登録フォームを開く
+            </a>
+            <p class="text-xs text-zinc-600 mt-6">
+                ※ Googleフォームへ移動します
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-white/5 bg-black py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-5 h-5 bg-gradient-to-br from-blue-500 to-teal-400 rounded-sm"></div>
+                <span class="font-semibold text-zinc-300">N1 Validator</span>
+            </div>
+            
+            <div class="text-sm text-zinc-500">
+                &copy; 2026 株式会社Strategic Orcestra. All rights reserved.
+            </div>
+            
+            <div class="flex gap-6 text-sm text-zinc-500">
+                <a href="#" class="hover:text-white transition-colors">プライバシーポリシー</a>
+                <a href="#" class="hover:text-white transition-colors">特定商取引法に基づく表記</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSd67EHBK0fG9G09nS8NLRdcsfnnzmyF9t7SKxFsyJp1zqwQeQ/viewform?usp=publish-editor" target="_blank" class="hover:text-white transition-colors">お問い合わせ</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
